@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SmartTransportDispatch.API/SmartTransportDispatch.API.csproj" />
+    <Project Path="src/SmartTransportDispatch.Application/SmartTransportDispatch.Application.csproj" />
+    <Project Path="src/SmartTransportDispatch.Domain/SmartTransportDispatch.Domain.csproj" />
+    <Project Path="src/SmartTransportDispatch.Infrastructure/SmartTransportDispatch.Infrastructure.csproj" />
+  </Folder>
+</Solution>

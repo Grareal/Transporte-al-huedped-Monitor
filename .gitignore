@@ -1,0 +1,23 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+Deploy/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Backend wwwroot (generado en deploy)
+backend/src/SmartTransportDispatch.API/wwwroot/
+
+# Logs
+*.log
+logs/
+
+# Env / secrets
+.env
+.env.local
+appsettings.Production.json

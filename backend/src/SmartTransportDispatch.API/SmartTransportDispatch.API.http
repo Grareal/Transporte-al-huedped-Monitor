@@ -1,0 +1,6 @@
+@SmartTransportDispatch.API_HostAddress = http://localhost:5069
+
+GET {{SmartTransportDispatch.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
